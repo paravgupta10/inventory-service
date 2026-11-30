@@ -1,0 +1,11 @@
+.git
+.github
+.gitlab
+.gitlab-ci.yml
+.vista
+tests
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+.env
